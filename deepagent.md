@@ -16,3 +16,7 @@ $ curl http://127.0.0.1:11435/v1/models
 
 ```
 
+[MOVO Community Edition](https://github.com/himovo/movo)
+MOVO brings DSH Agents from development experiments into enterprise production. It combines the DSH Runtime, Skills, Tools and MCP ecosystem with a deployable user workspace, tri-engine enterprise knowledge, identity and access control, administration, governance and file delivery.
+
+<img width="585" height="331" alt="Screenshot 2026-12-20 at 12 57 59 PM" src="https://github.com/user-attachments/assets/21785a5c-4cb0-4c9a-b753-b48d5a39a3d3" />
