@@ -2,6 +2,38 @@
 
 [The Missing Layer Between Your AI Agent and Production](https://spiralscout.com/blog/missing-layer-ai-agent-production-runtime)
 
+[Human-in-the-Loop AI Agents](https://dev.to/sarasvi/human-in-the-loop-ai-agents-implementing-approvals-before-actions-in-python-560g)
+
+```
+import requests
+
+def execute_approved_actions():
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute("SELECT id, tool_name, payload FROM pending_actions WHERE status = 'APPROVED'")
+    rows = cursor.fetchall()
+
+    for row in rows:
+        action_id, tool_name, payload_str = row
+        payload = json.loads(payload_str)
+
+        try:
+            if tool_name == "create_invoice":
+                # Simulated external API call to accounting software
+                print(f"Executing create_invoice for {payload['client']} (${payload['amount']})")
+                # response = requests.post("https://api.accounting.com/invoices", json=payload)
+
+            # Mark as executed
+            cursor.execute("UPDATE pending_actions SET status = 'EXECUTED' WHERE id = ?", (action_id,))
+            conn.commit()
+            print(f"[SUCCESS] Action #{action_id} executed successfully.")
+        except Exception as e:
+            print(f"[ERROR] Failed to execute action #{action_id}: {e}")
+
+    conn.close()
+```
+    
+
 [I want to build an AI agent today ](https://x.com/hooeem/status/2037250422403113188)
 
 - <img width="569" height="317" alt="Screenshot 2026-04-16 at 4 43 06 PM" src="https://github.com/user-attachments/assets/e0318882-8dda-4763-b1a1-a4de06be95e0" />
