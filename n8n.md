@@ -31,3 +31,13 @@ In this repo, you can find the n8n templates
 <img width="1154" height="478" alt="Screenshot 2026-12-21 at 6 42 17 PM" src="https://github.com/user-attachments/assets/229c4688-61a4-41a5-8f5f-23b51e9dddd2" />
 
 <img width="1662" height="825" alt="Screenshot 2026-12-21 at 6 54 10 PM" src="https://github.com/user-attachments/assets/f76ea351-9d36-4d97-b6d7-22f846360501" />
+
+## How to build Ai Agent to automatically draft gmail replies 
+
+<img width="1536" height="769" alt="Screenshot 2026-12-22 at 11 13 55 AM" src="https://github.com/user-attachments/assets/72d66375-eccc-4fa2-afa3-2a5213255b3d" />
+
+<img width="1678" height="820" alt="Screenshot 2026-12-22 at 11 19 25 AM" src="https://github.com/user-attachments/assets/01d5b013-7bdc-4aff-a668-fe1a49b1ca01" />
+
+<img width="1503" height="762" alt="Screenshot 2026-12-22 at 11 22 22 AM" src="https://github.com/user-attachments/assets/b70ff169-0972-4dc9-9f18-a64192762da6" />
+
+<img width="1686" height="814" alt="Screenshot 2026-12-22 at 11 24 17 AM" src="https://github.com/user-attachments/assets/4edafa7c-1066-463d-9d48-e62548bb2f54" />
