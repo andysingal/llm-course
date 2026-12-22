@@ -41,3 +41,12 @@ In this repo, you can find the n8n templates
 <img width="1503" height="762" alt="Screenshot 2026-12-22 at 11 22 22 AM" src="https://github.com/user-attachments/assets/b70ff169-0972-4dc9-9f18-a64192762da6" />
 
 <img width="1686" height="814" alt="Screenshot 2026-12-22 at 11 24 17 AM" src="https://github.com/user-attachments/assets/4edafa7c-1066-463d-9d48-e62548bb2f54" />
+
+### n8n Authentication Methods: API Keys, OAuth2, and Workflow Integration
+```
+{{ $node["My Previous Node"].json }}
+
+```
+
+
+
